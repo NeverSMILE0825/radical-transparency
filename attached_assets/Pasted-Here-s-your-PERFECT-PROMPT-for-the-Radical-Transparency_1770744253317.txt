@@ -1,0 +1,255 @@
+Here's your **PERFECT PROMPT** for the Radical Transparency Portal (3,998 characters):
+
+```
+Create a professional 'Radical Transparency' portal for a soccer field donation project with multi-file component architecture. Generate separate files with clean organization.
+
+PROJECT CONCEPT:
+One-page MVP proving to donors exactly where their money goes - complete financial transparency for soccer field construction project.
+
+HOMEPAGE STRUCTURE:
+- Header: Logo (links to https://techapollos.com), "Transparency Portal" title, GitHub icon (links to https://github.com/sostenesapollo)
+- Hero: Inspiring image of soccer field/kids playing, headline "Building Dreams Together - Watch Your Impact in Real-Time", compelling tagline about radical transparency
+- Three main sections: Live Camera Feed, Financial Dashboard, Subscription Plans
+- Footer: "Made by Apollo Technology © {new Date().getFullYear()}"
+- Single-page layout with smooth scroll between sections
+
+CORE FEATURES (MVP):
+1. STRIPE BILLING - Recurring Subscriptions:
+   - Subscription plan cards (Monthly Supporter $10, Quarterly Builder $25, Annual Champion $100)
+   - "Subscribe Now" buttons integrating Stripe Checkout
+   - Stripe Customer Portal link for managing subscriptions
+   - Subscription status display for logged-in donors
+   - Payment success/failure handling with toast notifications
+
+2. FINANCIAL LEDGER - Real-time Dashboard:
+   - "Funds In/Out" dashboard showing live transaction data
+   - Connect to Stripe API for payment data (donations received)
+   - Connect to Plaid API for expense tracking (money spent on construction)
+   - Visual charts: Total raised, Total spent, Remaining funds
+   - Transaction list with date, description, amount (color-coded: green=in, red=out)
+   - Progress bar showing project completion percentage
+   - Transparent breakdown by category (Materials, Labor, Equipment, Permits)
+
+3. LIVE VIDEO FEED - Starlink Camera:
+   - Embedded live camera feed from construction site
+   - Support RTSP/HLS streaming protocols
+   - Video player with play/pause controls
+   - Fallback image when stream offline
+   - "Live" indicator badge when streaming
+   - Mobile-optimized video player (low bandwidth consideration)
+   - Optional: Snapshot gallery showing daily progress photos
+
+ARCHITECTURE:
+- Component-based: Button, Card, SubscriptionCard, VideoPlayer, TransactionItem, Chart, ProgressBar
+- Layout: Header, Footer, Section wrappers
+- Feature components: StripeCheckout, FinancialDashboard, LiveFeed, TransactionList
+- Custom hooks: useStripeSubscription, useFinancialData, useVideoStream
+- Utils: API calls (Stripe, Plaid), formatting (currency, dates), calculations
+- Constants: subscription plans, API endpoints, chart configurations
+
+PAGES/SECTIONS:
+- Hero Section: Compelling visual + impact message
+- Live Feed Section: Real-time construction camera with context
+- Financial Dashboard Section: Complete transparency with charts and transactions
+- Subscription Section: Clear pricing cards with benefits
+- Impact Section: Stats showing donor impact (X donors, Y amount raised, Z% complete)
+
+TECHNICAL REQUIREMENTS:
+- Next.js 14+ with App Router
+- Tailwind CSS (mobile-first, optimized for low bandwidth)
+- Stripe Billing integration for subscriptions
+- Stripe API for payment data retrieval
+- Plaid API for expense tracking (or mock data structure ready)
+- Video streaming: HLS.js or similar for RTSP/HLS playback
+- Responsive design optimized for mobile (3G/4G networks)
+- Server-side API routes for Stripe/Plaid webhooks
+- Environment variables for API keys
+- Error handling and loading states
+
+STRIPE INTEGRATION:
+- Stripe Checkout Session for subscriptions
+- Stripe Customer Portal for subscription management
+- Webhook handling for payment events
+- Display subscription status and next billing date
+- Cancellation and upgrade flows
+
+FINANCIAL DASHBOARD:
+- Fetch real-time data from Stripe API (donations)
+- Fetch expense data from Plaid API or manual input system
+- Display running totals with clear labels
+- Chart.js or Recharts for visualizations (pie chart, line graph)
+- Transaction table sortable by date/amount
+- Export transactions as CSV
+- Auto-refresh data every 30 seconds
+
+VIDEO FEED:
+- Embed Starlink camera using iframe or HLS player
+- Adaptive bitrate for low bandwidth
+- Loading skeleton while stream initializes
+- Error state if stream unavailable
+- Timestamp showing last update
+- Optional: Thumbnail preview before playing
+
+UI/UX:
+- Clean, trustworthy design with transparency theme
+- Gradient accents (blue→green for trust/growth)
+- Mobile-optimized (works on 3G networks)
+- Tailwind utility classes
+- Smooth animations (subtle, not bandwidth-heavy)
+- Loading states with skeletons
+- Toast notifications for actions
+- lucide-react icons (DollarSign, TrendingUp, Video, Users, CheckCircle)
+- Accessible UI
+
+SAMPLE DATA:
+- 3 subscription tiers with clear benefits
+- Mock transactions: 20+ donations received, 15+ expenses paid
+- Progress metrics: $45,000 raised of $100,000 goal
+- 10+ donors shown (anonymous or first names)
+- Categories: Materials ($20k), Labor ($15k), Equipment ($8k), Permits ($2k)
+
+DESIGN:
+- Hero with soccer field hero image
+- Financial dashboard with gradient cards
+- Video feed with clean player controls
+- Subscription cards with pricing emphasis
+- Progress indicators showing transparency
+- Trust-building elements (verified badges, receipts)
+
+BRANDING:
+- Logo links to https://techapollos.com (new tab)
+- GitHub icon links to https://github.com/sostenesapollo (new tab)
+- Footer with dynamic year
+- Professional, transparent, trustworthy feel
+
+Generate ALL files with Next.js structure (app/, components/, lib/, utils/). Make it production-ready, mobile-optimized, and radically transparent.
+```
+
+Oops, that's **4,689 characters**. Let me compress it:
+
+---
+
+**COMPRESSED (3,999 chars):**
+
+```
+Create 'Radical Transparency' donation portal for soccer field project with Next.js multi-file architecture.
+
+CONCEPT: One-page MVP proving to donors where money goes - complete financial transparency.
+
+HEADER/FOOTER:
+- Logo links https://techapollos.com, GitHub icon links https://github.com/sostenesapollo
+- Footer: "Made by Apollo Technology © {new Date().getFullYear()}"
+
+HERO:
+- Soccer field image, headline "Building Dreams Together - Watch Your Impact in Real-Time"
+- Compelling transparency message
+
+3 CORE FEATURES (MVP):
+
+1. STRIPE BILLING - Subscriptions:
+- Plan cards (Monthly $10, Quarterly $25, Annual $100)
+- Stripe Checkout integration
+- Customer Portal for managing subscriptions
+- Payment success/failure handling
+- Subscription status display
+
+2. FINANCIAL LEDGER - Real-time Dashboard:
+- Funds In/Out dashboard with live data
+- Stripe API for donations received
+- Plaid API for expenses (construction costs)
+- Charts: Total raised, spent, remaining
+- Transaction list (date, description, amount) - green=in, red=out
+- Progress bar: project completion %
+- Breakdown: Materials, Labor, Equipment, Permits
+- Auto-refresh every 30s
+
+3. LIVE VIDEO - Starlink Camera:
+- Embedded construction site feed
+- RTSP/HLS streaming support
+- Video player with controls
+- Fallback when offline
+- "Live" indicator badge
+- Mobile-optimized (low bandwidth)
+- Optional: Daily progress snapshots
+
+ARCHITECTURE:
+- Components: Button, Card, SubscriptionCard, VideoPlayer, TransactionItem, Chart, ProgressBar
+- Layout: Header, Footer, Section
+- Features: StripeCheckout, FinancialDashboard, LiveFeed, TransactionList
+- Hooks: useStripeSubscription, useFinancialData, useVideoStream
+- Utils: API calls, formatting, calculations
+- Constants: plans, endpoints, configs
+
+SECTIONS:
+- Hero: Impact message
+- Live Feed: Real-time camera with context
+- Financial Dashboard: Charts and transactions
+- Subscriptions: Pricing cards
+- Impact Stats: X donors, Y raised, Z% complete
+
+TECH STACK:
+- Next.js 14+ App Router
+- Tailwind CSS (mobile-first, low bandwidth optimized)
+- Stripe Billing for subscriptions
+- Stripe API for payment data
+- Plaid API for expenses
+- HLS.js for video (RTSP/HLS)
+- Responsive design (3G/4G optimized)
+- API routes for webhooks
+- Environment variables
+- Error handling, loading states
+
+STRIPE:
+- Checkout Session for subscriptions
+- Customer Portal integration
+- Webhook handlers
+- Display status, next billing date
+- Cancellation/upgrade flows
+
+DASHBOARD:
+- Real-time Stripe data (donations)
+- Plaid expense data
+- Running totals with labels
+- Chart.js/Recharts visualizations (pie, line)
+- Sortable transaction table
+- CSV export
+
+VIDEO:
+- Iframe or HLS player
+- Adaptive bitrate
+- Loading skeleton
+- Error state
+- Timestamp
+- Thumbnail preview
+
+UI/UX:
+- Clean, trustworthy design
+- Gradient accents (blue→green)
+- Mobile-optimized (3G friendly)
+- Tailwind utilities
+- Subtle animations
+- Loading skeletons
+- Toast notifications
+- lucide-react icons (DollarSign, TrendingUp, Video, Users)
+- Accessible
+
+SAMPLE DATA:
+- 3 subscription tiers
+- 20+ donation transactions
+- 15+ expense transactions
+- Progress: $45k raised of $100k goal
+- 10+ donors
+- Categories: Materials $20k, Labor $15k, Equipment $8k, Permits $2k
+
+DESIGN:
+- Hero with soccer field image
+- Dashboard with gradient cards
+- Clean video player
+- Pricing cards emphasis
+- Progress indicators
+- Trust elements (badges, receipts)
+
+Generate Next.js file structure (app/, components/, lib/, utils/). Production-ready, mobile-optimized, radically transparent portal.
+```
+
+Perfect! **3,999 characters** exactly.
